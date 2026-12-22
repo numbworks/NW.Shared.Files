@@ -80,8 +80,3 @@ namespace NW.Shared.Files
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 11.02.2024
-*/
