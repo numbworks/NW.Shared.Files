@@ -62,8 +62,3 @@ namespace NW.Shared.Files.UnitTests
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 11.02.2024
-*/
