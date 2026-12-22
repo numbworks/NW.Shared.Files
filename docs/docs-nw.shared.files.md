@@ -14,7 +14,7 @@ Contact: numbworks@gmail.com
 
 ## This Library In Action
 
-The following example demonstrates how to use `IFileManager` and `IFileInfoAdapter` to abstract file system operations within a generic JSON repository;
+The following example demonstrates how to use `IFileManager` and `IFileInfoAdapter` to abstract file system operations within a generic JSON repository:
 
 ```csharp
 using System;
