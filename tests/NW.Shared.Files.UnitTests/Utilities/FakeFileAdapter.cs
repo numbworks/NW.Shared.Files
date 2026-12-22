@@ -98,10 +98,3 @@ namespace NW.Shared.Files.UnitTests.Utilities
 
     }
 }
-
-/*
-
-    Author: numbworks@gmail.com
-    Last Update: 11.02.2024
-
-*/
